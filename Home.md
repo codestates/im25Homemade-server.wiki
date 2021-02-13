@@ -168,7 +168,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ### Back End
 
-**Database**
+- Database
 
 <img src="https://user-images.githubusercontent.com/66257825/107845928-bdf7a900-6e22-11eb-958e-48322bfdd014.png" width="200" height="200">
 
@@ -194,6 +194,14 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <br/>
 
 - Deploy
+
+|이름|내용|
+|:---:|:---:|
+|AWS S3| 이미지 전용 버킷 / 레시피, 유저 아바타 사진 관리 목적 |
+|AWS ROUTE 53| Homemade 도메인 연결 목적 |
+|AWS EC2|배포용 Server |
+|AWS RDS|배포용 DB / 데이터베이스 저장 목적|
+
  1. AWS EC2
  2. AWS ROUTE 53
  3. AWS S3 (image_bucket)
