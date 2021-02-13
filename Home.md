@@ -28,14 +28,24 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ---
 
+### 시스템 아키텍쳐
+[https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1](figma)
+
+
+
 ### 기술 스택
 
 #### Front End
 ![React](https://drive.google.com/file/d/1JGchNA-LTeuG8eFO43hYG6xO0-dEZbVP/view?usp=sharing)
 ![React Hooks](https://drive.google.com/file/d/1vi50dkymA6NqRaOsuoEJalJPEk_s2CT_/view?usp=sharing)
-
+- axios, styled-components
+- AWS S3, AWS ROUTE 53
+- figma
 
 #### Back End
 ![My Sql](https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing)
 ![Node.js](https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing)
+- Multer, Multer S3, Sequelize, crypto
+- AWS EC2, AWS ROUTE 53, AWS RDS, AWS PM2, AWS-SDK 
+-  dbdiagram, gitbook
 
