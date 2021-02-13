@@ -213,8 +213,15 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <br/>
 
 - Tools
- 1. dbdiagram
- 2. gitbook
+
+
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846180-0912bb80-6e25-11eb-8c92-a9ea5660fbf4.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846183-0adc7f00-6e25-11eb-96f1-a7a91ac601f1.png">
+
+|이름|내용|
+|:---:|:---:|
+|gitbook| API 문서 작성 목적 |
+|dbdiagram| 스키마 테이블 기획, 관계구성 표현 목적 |
 
 <br/>
 <br/>
