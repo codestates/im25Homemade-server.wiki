@@ -167,16 +167,28 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 
 ### Back End
+
 **Database**
-<img src="https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing" width="200" height="200">
-<img src="https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing" width="200" height="200">
+
+<img src="https://user-images.githubusercontent.com/66257825/107845928-bdf7a900-6e22-11eb-958e-48322bfdd014.png" width="200" height="200">
 
 <br/>
 
 - Library
- 1. Multer, Mutlter S3
- 2. Sequelize
- 3. crypto
+
+<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845930-be903f80-6e22-11eb-82bd-5582e25fb7ff.png">
+<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845979-63ab1800-6e23-11eb-9a86-847cdb9a7fb7.png">
+<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846001-9228f300-6e23-11eb-84af-b21ad49c7cc3.png">
+
+
+|이름|내용|
+|:---:|:---:|
+|Sequelize| database 관계 설정, ORM형식으로 DB CRUD 목적 |
+|Multer S3| 레시피 이미지 S3 이미지 버켓에 저장목적 |
+|crypto|유저 비밀번호 암호화 저장 목적|
+
+
+
 
 <br/>
 <br/>
