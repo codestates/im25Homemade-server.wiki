@@ -52,16 +52,35 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 ### Front End
 
 - Framework
-
 <img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="200" height="200">
 <img src="https://user-images.githubusercontent.com/66257825/107843990-1626af00-6e13-11eb-828e-5f5d673b4521.png" width="200" height="200">
+|이름|내용|
+|:---:|:---:|
+|리액트 | ~~~~ 에 사용|
+|리액트 훅스 | ~~~~ 에 사용|
+
+
 
 - Library
  1. axios 
  2. styled-components
+[ 여기에 사진]
+[ 여기에 사진]
+
+|이름|내용|
+|:---:|:---:|
+|axios | ~~~~ 에 사용|
+|styled_componets | ~~~~ 에 사용|
 
 - Tools
  1. figma 
+
+[ 여기에 사진]
+
+|이름|내용|
+|:---:|:---:|
+|figma | ~~~~ 에 사용|
+
 
 - Deploy
  1. AWS S3
@@ -72,6 +91,8 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 **Database**
 <img src="https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing" width="200" height="200">
 <img src="https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing" width="200" height="200">
+
+
 
 - Library
  1. Multer, Mutlter S3
