@@ -4,6 +4,14 @@
 레시피 글 작성자는 사진과 조리에 필요한 순서들을 step에 맞게 기록하고, 
 Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있는 집밥을 먹을 수 있습니다.
 
+<br/>
+GIT HUB repository
+
+|구별|저장소 링크|
+|:---:|:---:|
+|Client|https://github.com/codestates/Homemade-client|
+|Server|https://github.com/codestates/im25Homemade-server|
+
 
 ---
 
