@@ -5,9 +5,9 @@
 Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있는 집밥을 먹을 수 있습니다.
 
 
-## 우리들의 시크릿 레시피 Homemade
-
 ---
+
+## 우리들의 시크릿 레시피 Homemade
 
 ### 기능별 담당자
 
@@ -47,9 +47,9 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ---
 
-### 기술 스택
+## 기술 스택
 
-#### Front End
+### Front End
 
 - Framework
 
@@ -68,7 +68,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
  2. AWS ROUTE 53
 
 
-#### Back End
+### Back End
 **Database**
 <img src="https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing" width="200" height="200">
 <img src="https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing" width="200" height="200">
