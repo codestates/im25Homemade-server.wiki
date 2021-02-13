@@ -63,8 +63,6 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 
 - Library
- 1. axios 
- 2. styled-components
 
 [ 여기에 사진]
 [ 여기에 사진]
