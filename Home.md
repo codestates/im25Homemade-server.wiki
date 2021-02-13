@@ -41,21 +41,41 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 #### Front End
 
-**framework**
+- Framework
 
 <img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="200" height="200">
 <img src="https://user-images.githubusercontent.com/66257825/107843990-1626af00-6e13-11eb-828e-5f5d673b4521.png" width="200" height="200">
 
-**library**
-- axios, styled-components
-- AWS S3, AWS ROUTE 53
-- figma
+- Library
+ 1. axios 
+ 2. styled-components
+
+- Tools
+ 1. figma 
+
+- Deploy
+ 1. AWS S3
+ 2. AWS ROUTE 53
+
 
 #### Back End
 **Database**
 <img src="https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing" width="200" height="200">
 <img src="https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing" width="200" height="200">
-- Multer, Multer S3, Sequelize, crypto
-- AWS EC2, AWS ROUTE 53, AWS RDS, AWS PM2, AWS-SDK 
--  dbdiagram, gitbook
+
+- Library
+ 1. Multer, Mutlter S3
+ 2. Sequelize
+ 3. crypto
+
+
+- Deploy
+ 1. AWS EC2
+ 2. AWS ROUTE 53
+ 3. AWS S3 (image_bucket)
+ 4. AWS RDS
+ 
+- Tools
+ 1. dbdiagram
+ 2. gitbook
 
