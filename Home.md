@@ -34,9 +34,24 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 [https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1](figma)
 
 - 메인화면 
+<img width="1422" alt="스크린샷 2021-02-13 오후 4 56 51" src="https://user-images.githubusercontent.com/66257825/107845188-03b17300-6e1d-11eb-976c-e6ed31d1a744.png">
+
+
  1. 금주의 인기레시피 확인
+
+<img width="1429" alt="스크린샷 2021-02-13 오후 4 56 57" src="https://user-images.githubusercontent.com/66257825/107845198-1a57ca00-6e1d-11eb-9d8c-75f03540d5ce.png">
+
+
  2. 로그인 / 로그아웃
+
+
+
+<img width="1427" alt="스크린샷 2021-02-13 오후 4 57 19" src="https://user-images.githubusercontent.com/66257825/107845214-4a06d200-6e1d-11eb-9878-9c27b750ed2e.png">
+
+
  3. 카테고리 네비게이션 바
+!(https://user-images.githubusercontent.com/66257825/107845241-70c50880-6e1d-11eb-80fd-323a382f31d1.png)
+
 
 <br/>
 <br/> 
