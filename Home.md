@@ -176,9 +176,9 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 - Library
 
-<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845930-be903f80-6e22-11eb-82bd-5582e25fb7ff.png">
-<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845979-63ab1800-6e23-11eb-9a86-847cdb9a7fb7.png">
-<img width="346" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846001-9228f300-6e23-11eb-84af-b21ad49c7cc3.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845930-be903f80-6e22-11eb-82bd-5582e25fb7ff.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107845979-63ab1800-6e23-11eb-9a86-847cdb9a7fb7.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846001-9228f300-6e23-11eb-84af-b21ad49c7cc3.png">
 
 
 |이름|내용|
