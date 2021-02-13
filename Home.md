@@ -72,9 +72,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 ### 마이페이지
 
  1. 내 정보 보기
-
-<img width="855" alt="스크린샷 2021-02-13 오후 4 59 19" src="https://user-images.githubusercontent.com/66257825/107845556-b2ef4980-6e1f-11eb-9117-b7bcb7ab0076.png">
-
+<img width="300" alt="스크린샷 2021-02-13 오후 4 59 19" src="https://user-images.githubusercontent.com/66257825/107845556-b2ef4980-6e1f-11eb-9117-b7bcb7ab0076.png">
 : 내 정보와 내가 올린 레시피를 확인할 수 있는 페이지로 구성
 
  2. 내 정보 수정
