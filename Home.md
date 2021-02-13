@@ -140,8 +140,9 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 - Library
 
-[ 여기에 사진]
-[ 여기에 사진]
+
+![image](https://user-images.githubusercontent.com/66257825/107845653-753ef080-6e20-11eb-9e7c-d13c6f6229c2.png)
+
 
 |이름|내용|
 |:---:|:---:|
