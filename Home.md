@@ -31,13 +31,17 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 ### 시스템 아키텍쳐
 [https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1](figma)
 
-
+- 메인화면 
+ 1. 금주의 인기레시피 확인
+ 2. 로그인 / 로그아웃
+ 3. 카테고리 네비게이션 바
+ 
 
 ### 기술 스택
 
 #### Front End
-![React](https://drive.google.com/file/d/1JGchNA-LTeuG8eFO43hYG6xO0-dEZbVP/view?usp=sharing)
-![React Hooks](https://drive.google.com/file/d/1vi50dkymA6NqRaOsuoEJalJPEk_s2CT_/view?usp=sharing)
+![React](https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png)
+![react-hooks00](https://user-images.githubusercontent.com/66257825/107843990-1626af00-6e13-11eb-828e-5f5d673b4521.png)
 - axios, styled-components
 - AWS S3, AWS ROUTE 53
 - figma
