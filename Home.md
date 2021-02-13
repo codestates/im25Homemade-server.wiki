@@ -40,7 +40,7 @@ GIT HUB repository
 
 ## 시스템 아키텍쳐
 
-[시스템 아키텍쳐 링크](https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1)
+[시스템 아키텍쳐](https://www.figma.com/file/pKy73fdwvQqtCzldYu7JhA/HomeMade?node-id=0%3A1&viewport=584%2C335%2C0.07139255106449127)
 
 ### 메인화면 
 <img width="855" alt="스크린샷 2021-02-13 오후 4 56 51" src="https://user-images.githubusercontent.com/66257825/107845188-03b17300-6e1d-11eb-976c-e6ed31d1a744.png">
