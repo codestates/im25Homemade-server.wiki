@@ -30,7 +30,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ---
 
-### 시스템 아키텍쳐
+## 시스템 아키텍쳐
 [https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1](figma)
 
 - 메인화면 
@@ -55,6 +55,14 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 <br/>
 <br/>
+
+---
+## 스키마
+[https://dbdiagram.io/d/601bc54e80d742080a3925bd](dbdiagram)
+
+<img width="802" alt="스크린샷 2021-02-13 오후 4 38 35" src="https://user-images.githubusercontent.com/66257825/107844796-f6df5000-6e19-11eb-9975-5dd777a74fc6.png">
+
+
 
 ---
 
@@ -109,13 +117,15 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <img src="https://drive.google.com/file/d/1S-GVqYGfkOq7rkAUegP4BgKK7RjhOGPK/view?usp=sharing" width="200" height="200">
 <img src="https://drive.google.com/file/d/1w6O91zeOVAY7WPHOyqXKUxDpe-HfOOWb/view?usp=sharing" width="200" height="200">
 
-
+<br/>
 
 - Library
  1. Multer, Mutlter S3
  2. Sequelize
  3. crypto
 
+<br/>
+<br/>
 
 - Deploy
  1. AWS EC2
@@ -123,7 +133,15 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
  3. AWS S3 (image_bucket)
  4. AWS RDS
  
+<br/>
+<br/>
+
 - Tools
  1. dbdiagram
  2. gitbook
+
+<br/>
+<br/>
+
+---
 
