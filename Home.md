@@ -62,6 +62,25 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 <img width="802" alt="스크린샷 2021-02-13 오후 4 38 35" src="https://user-images.githubusercontent.com/66257825/107844796-f6df5000-6e19-11eb-9975-5dd777a74fc6.png">
 
+|1 (hasMany)| N (belongsTo)|
+|:---:|:---:|
+| users |contents|
+| users |comments|
+| users |labals |
+| contents |comments|
+| contents |images|
+| categories | contents|
+
+|N (belongsToMany)| N (belongsToMany)|
+|:---:|:---:|
+| users |labels|
+| labels |users|
+
+
+|N (belongsTo)| N |
+|:---:|:---:|
+| user_label |users|
+| user_label |label|
 
 
 ---
