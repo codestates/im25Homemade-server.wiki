@@ -186,7 +186,10 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 |이름|내용|
 |:---:|:---:|
 |Node js| 비동기 활용 퍼포먼스 증가 목적 |
-|Express| 라우팅, Node js 효율적인 사용 목적  |
+|Express| 라우팅, Node js 효율적인 사용 목적 |
+
+<br/>
+<br/>
 
 - Database
 
@@ -199,7 +202,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 |Mysql| 무료로 사용가능하기 때문 |
 |Mysql| 널리 알려진 표준 SQL 형식을 사용 |
 
-
+<br/>
 <br/>
 
 - Library
@@ -245,6 +248,8 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 <img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846180-0912bb80-6e25-11eb-8c92-a9ea5660fbf4.png">
 <img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846183-0adc7f00-6e25-11eb-96f1-a7a91ac601f1.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846713-1336b900-6e29-11eb-9517-5da9df523a73.jpg">
+
 
 |이름|내용|
 |:---:|:---:|
