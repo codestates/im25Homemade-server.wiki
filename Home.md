@@ -49,9 +49,9 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <img width="1427" alt="스크린샷 2021-02-13 오후 4 57 19" src="https://user-images.githubusercontent.com/66257825/107845214-4a06d200-6e1d-11eb-9878-9c27b750ed2e.png">
 
 
- 3. 카테고리 네비게이션 바
+ 3. 회원가입
 
-<img width="1427" alt="스크린샷 2021-02-13 오후 4 57 19" src="https://user-images.githubusercontent.com/66257825/107845241-70c50880-6e1d-11eb-80fd-323a382f31d1.png">
+<img width="692" alt="스크린샷 2021-02-13 오후 4 57 41" src="https://user-images.githubusercontent.com/66257825/107845307-dca77100-6e1d-11eb-839b-f274208b21d5.png">
 
 
 <br/>
