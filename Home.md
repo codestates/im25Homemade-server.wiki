@@ -194,6 +194,11 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <br/>
 
 - Deploy
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846115-9dc8e980-6e24-11eb-99f0-d54678c01aea.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846118-a02b4380-6e24-11eb-8018-bc4461c52981.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846119-a0c3da00-6e24-11eb-9b23-487101e6e072.jpg">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846120-a15c7080-6e24-11eb-9eee-7224786b4f2b.png">
+
 
 |이름|내용|
 |:---:|:---:|
@@ -202,10 +207,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 |AWS EC2|배포용 Server |
 |AWS RDS|배포용 DB / 데이터베이스 저장 목적|
 
- 1. AWS EC2
- 2. AWS ROUTE 53
- 3. AWS S3 (image_bucket)
- 4. AWS RDS
+
  
 <br/>
 <br/>
