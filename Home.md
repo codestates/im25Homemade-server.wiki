@@ -177,6 +177,17 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ### Back End
 
+- Framework
+
+<img src="https://user-images.githubusercontent.com/66257825/107846523-c1d9fa00-6e27-11eb-8b08-b6e060605f17.jpg" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/66257825/107846524-c30b2700-6e27-11eb-99a1-06e33423cbfa.png" width="200" height="200">
+
+
+|이름|내용|
+|:---:|:---:|
+|Node js| 비동기 활용 퍼포먼스 증가 목적 |
+|Express| 라우팅, Node js 효율적인 사용 목적  |
+
 - Database
 
 <img src="https://user-images.githubusercontent.com/66257825/107845928-bdf7a900-6e22-11eb-958e-48322bfdd014.png" width="200" height="200">
