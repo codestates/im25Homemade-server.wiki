@@ -119,6 +119,37 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 | user_label |users|
 | user_label |label|
 
+---
+API 
+[API 문서](https://bon-appetit.gitbook.io/homemade-api-docs/)
+
+
+<img width="216" alt="스크린샷 2021-02-13 오후 6 31 10" src="https://user-images.githubusercontent.com/66257825/107846799-f2229800-6e29-11eb-8f7a-ffcc9a03d85f.png">
+
+|GET|API명|설명|엔드포인트|
+|:---:|:---:|:---:|:---:|
+|GET|user info|유저 정보 GET, 마이페이지 데이터 전달용|users/userinfo|
+|GET|my recipes|내가 작성한 레시피 보기|users/myrecipes|
+|GET|recipes|검색어 & 카테고리별 레시피 분류, 결과얻기|recipes/recipes|
+|GET|recipe|레시피 클릭했을 때의 레시피 정보(상세정보 GET)|recipes/recipe|
+|GET|check email|email 중복 여부 판단|users/checkemail|
+
+|POST|API명|설명|엔드포인트|
+|:---:|:---:|:---:|:---:|
+|POST|sign in|로그인, 엑세스 토큰 발급|users/singin|
+|POST|sign out|로그아웃|users/singout|
+|POST|sign up|회원가입|users/signup|
+|POST|content|레시피 글 작성|recipes/content|
+|POST|comment|레시피 글의 댓글 작성|recipes/comment|
+
+|PATCH|API명|설명|엔드포인트|
+|:---:|:---:|:---:|:---:|
+|PATCH|update userinfo|회원 정보 변경|users/uuserinfo|
+|PATCH|update content|레시피 글 수정|users/ucontent|
+|PATCH|update comment|회원가입|users/ucomment|
+|PATCH|update password|레시피 글 작성|users/upassword|
+
+
 
 ---
 
@@ -258,6 +289,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 <br/>
 <br/>
+
 
 ---
 
