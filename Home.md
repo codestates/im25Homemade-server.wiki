@@ -172,6 +172,14 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 <img src="https://user-images.githubusercontent.com/66257825/107845928-bdf7a900-6e22-11eb-958e-48322bfdd014.png" width="200" height="200">
 
+
+
+|이름|사용 이유|
+|:---:|:---:|
+|Mysql| 무료로 사용가능하기 때문 |
+|Mysql| 널리 알려진 표준 SQL 형식을 사용 |
+
+
 <br/>
 
 - Library
