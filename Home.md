@@ -33,23 +33,23 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 ## 시스템 아키텍쳐
 [https://www.figma.com/file/aUgEHT7VDa7wplHAZmxlNi/Homemade-pages?node-id=0%3A1](figma)
 
-- 메인화면 
+### 메인화면 
 <img width="1422" alt="스크린샷 2021-02-13 오후 4 56 51" src="https://user-images.githubusercontent.com/66257825/107845188-03b17300-6e1d-11eb-976c-e6ed31d1a744.png">
 
 
- 1. 금주의 인기레시피 확인
+### 금주의 인기레시피 확인
 
 <img width="1429" alt="스크린샷 2021-02-13 오후 4 56 57" src="https://user-images.githubusercontent.com/66257825/107845198-1a57ca00-6e1d-11eb-9d8c-75f03540d5ce.png">
 
 
- 2. 로그인 / 로그아웃
+ ### 로그인 / 로그아웃
 
 
 
 <img width="1427" alt="스크린샷 2021-02-13 오후 4 57 19" src="https://user-images.githubusercontent.com/66257825/107845214-4a06d200-6e1d-11eb-9878-9c27b750ed2e.png">
 
 
- 3. 회원가입
+ ### 회원가입
 
 <img width="692" alt="스크린샷 2021-02-13 오후 4 57 41" src="https://user-images.githubusercontent.com/66257825/107845307-dca77100-6e1d-11eb-839b-f274208b21d5.png">
 
@@ -57,7 +57,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <br/>
 <br/> 
 
-- 레시피 작성
+### 레시피 작성
  1. 레시피 정보 작성
 
 <img width="855" alt="스크린샷 2021-02-13 오후 4 59 09" src="https://user-images.githubusercontent.com/66257825/107845436-b8985f80-6e1e-11eb-8ba5-cab2957579f9.png">
@@ -80,13 +80,14 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 ![스크린샷 2021-02-13 오후 5 19 05](https://user-images.githubusercontent.com/66257825/107845567-c995a080-6e1f-11eb-8014-763acb738eb2.png)
 
-ㄴ 이곳에선 나의 계정 정보에 대해 변경이 가능합니다.
+ 이곳에선 나의 계정 정보에 대해 변경이 가능합니다.
 
  3. 내 레시피 보기
 ![스크린샷 2021-02-13 오후 5 19 27](https://user-images.githubusercontent.com/66257825/107845592-e6ca6f00-6e1f-11eb-8787-6af507b749ed.png)
 
-ㄴ 내가 작성한 레시피 목록을 볼 수 있습니다.
-ㄴ 이전 슬라이드, 다음 슬라이드 버튼으로 목록들을 확인할 수 있습니다. 
+ 내가 작성한 레시피 목록을 볼 수 있습니다.
+
+ 이전 슬라이드, 다음 슬라이드 버튼으로 목록들을 확인할 수 있습니다. 
 
 <br/>
 <br/>
