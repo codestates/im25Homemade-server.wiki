@@ -40,8 +40,7 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 ### 기술 스택
 
 #### Front End
-![React](https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png){: width="100" height="100"}
-<img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="40%">
+<img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="40%" height="40%">
 ![react-hooks00](https://user-images.githubusercontent.com/66257825/107843990-1626af00-6e13-11eb-828e-5f5d673b4521.png){: width="100" height="100"}
 - axios, styled-components
 - AWS S3, AWS ROUTE 53
