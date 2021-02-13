@@ -152,9 +152,8 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 <br/>
 
 - Tools
- 1. figma 
 
-[ 여기에 사진]
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846310-17150c00-6e26-11eb-9529-8056c2d15f56.png">
 
 |이름|내용|
 |:---:|:---:|
@@ -162,8 +161,16 @@ Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있
 
 
 - Deploy
- 1. AWS S3
- 2. AWS ROUTE 53
+
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846115-9dc8e980-6e24-11eb-99f0-d54678c01aea.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846118-a02b4380-6e24-11eb-8018-bc4461c52981.png">
+
+|이름|내용|
+|:---:|:---:|
+|AWS S3 | ~~~~ 에 사용|
+|AWS ROUTE 53 | ~~~~ 에 사용|
+
+
 
 
 ### Back End
