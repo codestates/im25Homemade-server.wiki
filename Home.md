@@ -13,6 +13,7 @@ GIT HUB repository
 |Server|https://github.com/codestates/im25Homemade-server|
 
 
+
 ---
 
 ## 우리들의 시크릿 레시피 Homemade
@@ -316,7 +317,7 @@ API
 |:---:|:---:|
 |gitbook| API 문서 작성 목적 |
 |dbdiagram| 스키마 테이블 기획, 관계구성 표현 목적 |
-
+|postman| API 작동 테스트 목적 |
 
 <br/>
 <br/>
