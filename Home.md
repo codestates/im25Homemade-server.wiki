@@ -1,8 +1,8 @@
 # 한번 본 사람은 잊어도, 한번 먹은 음식은 못 잊는다
 
-- 이 프로젝트는 ~~~~~~~ 해서 ~~~~~~ 한 계기로 시작되었습니다.
-레시피 글 작성자는 사진과 조리에 필요한 순서들을 step에 맞게 기록하고, 
-Homemade 서비스를 이용하는 유저는 레시피들을 참고하여 맛있는 집밥을 먹을 수 있습니다.
+- 이 프로젝트는 코로나로 인한 사회적거리두기/비대면 업무가 증가함에 따라 집에서 보내는 시간이 늘어남으로서 직접 요리를 만들어 먹는 수요가 증가 할 것으로 판단되어 레시피 공유 플랫폼을 구상하게 되었습니다.
+회원 가입을 통해 레시피를 등록하고 공유 할 수 있으며, 다른사람의 레시피에 평점을 주거나 댓글을 작성 하여 소통할 수 있습니다.
+또한 메인 화면에서 금주의 인기 레시피를 선별적으로 보여줌으로서 타인으로 부터 좋은 평가를 받은 음식의 레시피를 노출시켜 맛있는 음식을 공유 할 수있습니다.
 
 <br/>
 GIT HUB repository
@@ -23,8 +23,8 @@ GIT HUB repository
 
 |이름|담당|설명|
 |:---:|:---:|:---:|
-|김남인|UX/UI / 레시피 정보|설명설명설명설명|
-|김지운|디자인 / 유저 정보|설명설명설명설명|
+|김남인|UX/UI, 디자인, recipe 상태관리 |recipe list, recipe 등록, 메인화면 구성|
+|김지운|UX/UI, 디자인, 유저 상태관리 |유저 회원가입, 로그인 , 회원정보 변경 화면 구성|
 
 <br/>
 <br/>
@@ -185,12 +185,10 @@ API
 
 - Framework
 <img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="200" height="200">
-<img src="https://user-images.githubusercontent.com/66257825/107843990-1626af00-6e13-11eb-828e-5f5d673b4521.png" width="200" height="200">
 
 |이름|내용|
 |:---:|:---:|
-|리액트 | ~~~~ 에 사용|
-|리액트 훅스 | ~~~~ 에 사용|
+|리액트 | 컴포넌트기반으로 재사용성이 용이, 컴포넌트별 상태관리가 용이  |
 
 <br/>
 <br/>
@@ -202,8 +200,8 @@ API
 
 |이름|내용|
 |:---:|:---:|
-|axios | ~~~~ 에 사용|
-|styled_componets | ~~~~ 에 사용|
+|axios | 서버 비동기 통신 |
+|styled_componets | javascript 파일 내에서 CSS를 사용하여 별도의 CSS 파일 생성 불필요.|
 
 <br/>
 <br/>
@@ -212,10 +210,18 @@ API
 
 <img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846310-17150c00-6e26-11eb-9529-8056c2d15f56.png">
 
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/58800945/107853647-8b69a280-6e5a-11eb-8d88-996fdc211da4.png">
+
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/58800945/107853759-1fd40500-6e5b-11eb-8277-dac7c368c80f.png">
+
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/58800945/107853831-80634200-6e5b-11eb-9a1b-36db9303506a.png">
+
 |이름|내용|
 |:---:|:---:|
-|figma | ~~~~ 에 사용|
-
+|figma |시스템아키텍쳐 설계 | 
+|git|버전관리|
+|ESlint| 협업간 코드style의 통일 목적|
+|prettier| 협업간 코드style의 통일 목적 (airbnb)|
 
 - Deploy
 
@@ -224,7 +230,7 @@ API
 
 |이름|내용|
 |:---:|:---:|
-|AWS S3 | ~~~~ 에 사용|
+|AWS S3 | 클라이언트 파일 배포 |
 |AWS ROUTE 53 | ~~~~ 에 사용|
 
 
@@ -310,6 +316,7 @@ API
 |:---:|:---:|
 |gitbook| API 문서 작성 목적 |
 |dbdiagram| 스키마 테이블 기획, 관계구성 표현 목적 |
+
 
 <br/>
 <br/>
