@@ -15,7 +15,7 @@ GIT HUB repository
 
 
 <br/>
-Project information
+PROJECT Information
 
 |구별|저장소 링크|
 |:---:|:---:|
