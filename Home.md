@@ -36,8 +36,8 @@ GIT HUB repository
 
 |이름|담당|설명|
 |:---:|:---:|:---:|
-|김용재|유저정보 API, 배포 |AWS 서비스들을 이용한 배포, 유저 정보 암호화|
-|송정현|레시피정보 API, 데이터 |multer를 이용한 S3버킷 이미지 업로드, DB생성 관리|
+|김용재|유저정보 API, 배포 |AWS 서비스들을 이용한 배포, 유저 정보 암호화, 토큰 인증|
+|송정현|레시피정보 API, 데이터 |multer를 이용한 S3버킷 이미지 업로드, DB생성 및 관리|
 
 ---
 
@@ -235,6 +235,18 @@ API
 |ESlint| 협업간 코드style의 통일 목적|
 |prettier| 협업간 코드style의 통일 목적 (airbnb)|
 
+- Deploy
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846118-a02b4380-6e24-11eb-8018-bc4461c52981.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/107846115-9dc8e980-6e24-11eb-99f0-d54678c01aea.png">
+<img width="200" height="200" alt="스크린샷 2020-03-09 오후 5 33 39" src="https://user-images.githubusercontent.com/66257825/108028010-76655d00-706e-11eb-810a-627c79fbc1ca.png">
+
+|:---:|:---:|
+|AWS S3 | 클라이언트 HTTPS 배포 목적 | 
+|AWS Route 53|Homemade 서버 도메인 연결 목적|
+|AWS Cloudfront| SSL 등록, 캐싱을 통한 빠른 데이터 전송속도 제공 목적|
+
+
+
 
 ### Back End
 
@@ -302,7 +314,7 @@ API
 |AWS S3| 이미지 전용 버킷 / 레시피, 유저 아바타 사진 관리 목적 |
 |AWS EC2|가상 서버를 구축, 보안 및 네트워크 구성, 스토리지 관리 목적 |
 |AWS RDS|배포용 DB / 데이터베이스 저장 목적|
-|AWS ROUTE 53| Homemade 도메인 연결 목적 |
+|AWS ROUTE 53| Homemade 서버 도메인 연결 목적 |
 |AWS ELB|네트워크 트래픽 분산을 통한 애플리케이션 확장성 개선 목적|
 |AWS certificate manager|HTTPS 제공, 보안 콘텐츠 제공 목적|
 |PM2|NodeJS 프로세서 관리, 무중단 서비스 운영 목적 |
