@@ -21,8 +21,8 @@
 
 |구별|저장소 링크|
 |:---:|:---:|
-|Project Link |[Project Link](homemade21.cf)|
-|Project Info |[Project Info](https://docs.google.com/presentation/d/1KDDAyge6P0j-1uQk9EI7u2H50AmYkYkNjlG4pjy09Xs/edit#slide=id.p)|
+|Project Link |[Project Link (Our Website)](homemade21.cf)|
+|Project Info |[Project Info (Information)](https://docs.google.com/presentation/d/1KDDAyge6P0j-1uQk9EI7u2H50AmYkYkNjlG4pjy09Xs/edit#slide=id.p)|
 
 
 
