@@ -9,16 +9,18 @@ GIT HUB repository
 
 |구별|저장소 링크|
 |:---:|:---:|
-|Client|https://github.com/codestates/Homemade-client|
-|Server|https://github.com/codestates/im25Homemade-server|
+|Client|[Client repository](https://github.com/codestates/Homemade-client)|
+|Server|[Server repository](https://github.com/codestates/im25Homemade-server)|
+
+
 
 <br/>
 Project information
 
 |구별|저장소 링크|
 |:---:|:---:|
-|Project Deploy Link |homemade21.cf|
-|Project Information |https://docs.google.com/presentation/d/1KDDAyge6P0j-1uQk9EI7u2H50AmYkYkNjlG4pjy09Xs/edit#slide=id.p|
+|Project Link |[Project Link](homemade21.cf)|
+|Project Info |[Project Info](https://docs.google.com/presentation/d/1KDDAyge6P0j-1uQk9EI7u2H50AmYkYkNjlG4pjy09Xs/edit#slide=id.p)|
 
 
 
