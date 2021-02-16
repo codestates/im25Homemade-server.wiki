@@ -5,7 +5,8 @@
 또한 메인 화면에서 금주의 인기 레시피를 선별적으로 보여줌으로서 타인으로 부터 좋은 평가를 받은 음식의 레시피를 노출시켜 맛있는 음식을 공유 할 수있습니다.
 
 <br/>
-GIT HUB repository
+
+**GIT HUB repository**
 
 |구별|저장소 링크|
 |:---:|:---:|
@@ -15,7 +16,8 @@ GIT HUB repository
 
 
 <br/>
-PROJECT Information
+
+**PROJECT Information**
 
 |구별|저장소 링크|
 |:---:|:---:|
