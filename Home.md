@@ -194,7 +194,7 @@ API
 - Framework
 <img src="https://user-images.githubusercontent.com/66257825/107843979-ff805800-6e12-11eb-8ee9-a77791e2212d.png" width="200" height="200">
 
-<img src="https://user-images.githubusercontent.com/58800945/108009761-b7497b80-7046-11eb-89b7-7e24037fd61d.png" width="250" height="200">
+<img src="https://user-images.githubusercontent.com/58800945/108009761-b7497b80-7046-11eb-89b7-7e24037fd61d.png" width="200" height="200">
 
 |이름|내용|
 |:---:|:---:|
